@@ -282,13 +282,14 @@ function hero_replace($html) {
         'local_dentist'    => ['地域の歯医者さん', 'LOCAL DENTIST', 'green', 'img07.jpg'],
         'visiting_dental'  => ['訪問歯科診療のご案内', 'VISITING DENTAL CARE', 'sky', 'img07.jpg'],
     ];
-    return preg_replace_callback('#<section class="page_fv">(.*?)</section>#s', function ($m) use ($defs, $T, $ROOT) {
+    $pos = ['local_dentist' => '50% 58%'];   // 写真ごとの、見せる位置（横 縦）
+    return preg_replace_callback('#<section class="page_fv">(.*?)</section>#s', function ($m) use ($defs, $T, $ROOT, $pos) {
         if (!preg_match('#images/([a-z_]+)/#', $m[1], $k) || !isset($defs[$k[1]])) return $m[0];
         $key = $k[1]; list($title, $en, $color, $fallback) = $defs[$key];
         if ($key === 'introduction' && strpos($m[1], 'alt="ポスター"') !== false) { $title = '歯の健康フェスタ ポスター展'; $en = 'POSTER EXHIBITION'; $color = 'teal'; $key = 'poster'; }
         $photo = file_exists("$ROOT/wp-content/themes/spacious-child/images/hero/$key.jpg") ? "images/hero/$key.jpg" : "images/slider/$fallback";
         return '<section class="page_fv pg-hero pg-hero--' . $color . '">'
-             . '<div class="pg-hero-photo" style="background-image:url(\'' . $T . '/' . $photo . '\')" role="presentation"></div>'
+             . '<div class="pg-hero-photo" style="background-image:url(\'' . $T . '/' . $photo . '\');background-position:' . ($pos[$key] ?? '50% 50%') . '" role="presentation"></div>'
              . '<div class="pg-hero-inner"><span class="pg-hero-en">' . $en . '</span><h1 class="pg-hero-title">' . $title . '</h1></div></section>';
     }, $html);
 }
