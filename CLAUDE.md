@@ -80,3 +80,4 @@
 - サイト内の検索ボックスは、作らない（ユーザー決定）。旧サイトにあったヘッダーの検索は、そのまま、なくす。
 - jQueryを、やめた（ユーザー指示）。使っていたのは、地域ページの地図の切り替えと、ポスター展のライトボックスだけだった。前者は `js/site.js`（約25行、jQueryなし）に置き換え。後者は、写真を新しいタブで大きく開く、ふつうのリンクにした（`tools/theme/page-postar.php`）。使っていないスクリプト（スライダー、ライトボックス、jQuery本体など）・CSS（slick、swiper など）・Font Awesome を、すべて削除した。`templates/header.html` の読み込みは、`site.js` だけ（トップページは、スクリプトなし）。
 - 上のタイトルの写真を、新デザインにした（ユーザー指示：案イ）。旧画像（題名入りの小さな画像）をやめ、題名を本物の文字にして、写真を背景にした帯（色は、ページごと：休日＝橙、地域・歯科助手講習会＝緑、健診＝ピンク、イベント・ポスター展＝青緑、訪問＝水色、ご紹介・リンク集＝青）。`tools/render.php` の `hero_replace()` が、全ページの旧 `page_fv` を置き換える。見た目は `css/sub.css` の `.pg-hero…`。写真は、`images/hero/<キー>.jpg`（キー：assistant_course、business_checkup、event、holiday_clinic、introduction、link、local_dentist、visiting_dental、poster）を置くと、それを使う。無い間は、仮の写真（`images/slider/` の、ユーザー提供の風景写真）を使う。使用許可のある素材は、ユーザーが選ぶ。素材の出所・利用条件は、このファイルに書く。旧タイトル画像（`images/*/main_image.png` など）は、使わなくなったが、まだ残してある。
+- 上のタイトルの仮の写真を入れ替えた（ユーザー指示）：歯科医師会のご案内＝医師会館の入口（img03）、休日診療のご案内＝桜と医師会館（img02）。
