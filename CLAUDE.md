@@ -99,3 +99,6 @@
 - 定款のPDFを、1ページだけ（表紙〜第4条。名称・事務所・目的・事業）の版に差し替えた（ユーザー指示。ユーザーが、現行のPDFから、1ページを切り出した）。ファイル名・リンクは同じ（`wp-content/uploads/2021/04/introduction_5_1.pdf`）。全文は、公開していない。手直しが済んだら、新しい定款のPDFに、差し替える。
 - 「業務・財務に関する資料」ページの項目名を「定款（一部公開）」にした（ユーザー指示。全文は非公開）。`tools/theme/page-introduction_5.php`。
 - 定款のボタンの文字を「開く」にした（ユーザー指示。`data/public-content.json` の `teikan_text`）。注意：`tools/extract.py` で取り出し直すと、元（平成26年6月～）に戻る。
+- 使わなくなった旧タイトル画像（各ページの `main_image.png`・`mainimage_sp`・`title_0X`、`visiting_dental/fv.jpg` など、35ファイル）を、削除した（ユーザー指示）。生成したページは、どれも参照していない（`check_site.py` で確認）。テンプレートの旧 `page_fv` は、`hero_replace()` が置き換えるため、そのまま残してある。
+- 「新しく作る」予定だった4点（`close.png`、`bx_loader.gif`、`prev_slider.png`、`next_slider.png`）は、jQueryとスライダーをやめたため、もう使う場所がない。作らない（ユーザー確認）。
+- 定款の全文は、載せない（ユーザー決定）。1ページ版のまま。
