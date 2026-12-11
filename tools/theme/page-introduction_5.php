@@ -45,7 +45,7 @@
     if( $posts ) : foreach( $posts as $post ) : setup_postdata( $post ); ?>
 <h2 class="ac-h">業務・財務に関する資料<small>Documents</small></h2>
 <ul class="fn-list">
-<li><span class="fn-label">定款</span><a class="fn-btn" href="<?php the_field('teikan'); ?>" target="_blank" rel="noopener noreferrer"><?php the_field('teikan_text'); ?></a></li>
+<li><span class="fn-label">定款（一部公開）</span><a class="fn-btn" href="<?php the_field('teikan'); ?>" target="_blank" rel="noopener noreferrer"><?php the_field('teikan_text'); ?></a></li>
 <li><span class="fn-label">事業報告</span><a class="fn-btn" href="<?php the_field('int-jigyohoukoku'); ?>" target="_blank" rel="noopener noreferrer"><?php the_field('int-jigyohoukoku_text'); ?></a></li>
 <li><span class="fn-label">貸借対照表</span><a class="fn-btn" href="<?php the_field('int-taisyaku'); ?>" target="_blank" rel="noopener noreferrer"><?php the_field('int-taisyaku_text'); ?></a></li>
 <li><span class="fn-label">正味財産増減計算書内訳書</span><a class="fn-btn" href="<?php the_field('int-zaisanzogen'); ?>" target="_blank" rel="noopener noreferrer"><?php the_field('int-zaisanzogen_text'); ?></a></li>
