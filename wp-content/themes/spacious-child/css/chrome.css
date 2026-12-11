@@ -17,6 +17,9 @@
 .brand { display: inline-block; color: #fff; text-decoration: none; }
 .brand-org { display: block; margin: 0 0 4px 2px; font-size: 12px; line-height: 1.2; letter-spacing: .22em; color: #fff; }
 .brand img { display: block; height: 52px; width: auto; max-width: none; }
+/* ロゴ：画像をやめ、本物の文字で組む（拡大しても、くっきり） */
+.brand-name { display: block; font-size: 36px; font-weight: 500; line-height: 1.15; letter-spacing: .05em; color: #fff; white-space: nowrap; }
+.brand-en { display: block; margin: 5px 0 0 2px; font-size: 11px; font-weight: 500; line-height: 1.2; letter-spacing: .48em; color: rgba(255, 255, 255, .88); white-space: nowrap; }
 .contact { text-align: right; font-size: 14px; line-height: 1.5; }
 .contact .tel { display: inline-block; margin-top: 2px; color: #fff; text-decoration: none; font-size: 26px; font-weight: 700; letter-spacing: .02em; }
 .gnav { background: rgba(255, 255, 255, .07); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: inset 0 1px 0 rgba(255,255,255,.18); }   /* 上の細い線は、帯の高さに含めない（ボタンの高さと、ぴったり合わせるため） */
@@ -35,7 +38,8 @@
 /* フッター */
 .site-footer { margin-top: 64px; background: linear-gradient(120deg, var(--navy-deep) 0%, var(--navy) 55%, var(--navy-light) 100%); padding: 36px 0 20px; }   /* ヘッダーと同じ濃い紺色 */
 .foot { display: grid; grid-template-columns: 1.1fr 1.4fr; gap: 28px; }
-.site-footer img { display: block; height: 48px; width: auto; max-width: none; margin-bottom: 12px; }
+.site-footer .brand-name { font-size: 30px; }
+.site-footer .brand-en { margin-bottom: 12px; font-size: 10px; }
 .site-footer p { margin: 0; line-height: 1.8; color: #fff; }
 .site-footer a { color: #fff; text-decoration: none; }   /* トップページと、ほかのページで、下線の有無をそろえる */
 .site-footer a:hover { text-decoration: underline; }
@@ -47,6 +51,9 @@
   .foot { grid-template-columns: 1fr; }
 }
 @media (max-width: 700px) {
+  .brand-name { font-size: 28px; }
+  .brand-en { font-size: 9.5px; letter-spacing: .4em; }
+  .site-footer .brand-name { font-size: 26px; }
   .contact { display: none; }  /* スマホでは、ヘッダーの住所と電話番号を表示しない（フッターには、残る） */
   .gnav .wrap { width: 100%; }                      /* 帯の幅いっぱいに、ボタンを広げる */
   .gnav label { display: flex; align-items: center; gap: 14px; min-height: 56px; margin: 0; padding: 0 16px; font-size: 16px;
