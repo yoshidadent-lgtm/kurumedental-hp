@@ -2170,7 +2170,7 @@
    "clinic_address": "西町219-9",
    "clinic_tel": "0942-35-5510",
    "clinic_remarks": "a:5:{i:0;s:33:\"local_dentist_clinic_option_name1\";i:1;s:33:\"local_dentist_clinic_option_name2\";i:2;s:33:\"local_dentist_clinic_option_name3\";i:3;s:33:\"local_dentist_clinic_option_name4\";i:4;s:33:\"local_dentist_clinic_option_name5\";}",
-   "holiday-clinic": "show",
+   "holiday-clinic": "hide",
    "holiday_days": "20261123"
   }
  },
@@ -2772,7 +2772,7 @@
    "clinic_address": "宮ノ陣6-22-1",
    "clinic_tel": "0942-34-3003",
    "clinic_remarks": "a:2:{i:0;s:33:\"local_dentist_clinic_option_name4\";i:1;s:33:\"local_dentist_clinic_option_name5\";}",
-   "holiday-clinic": "show",
+   "holiday-clinic": "hide",
    "holiday_days": "20261206"
   }
  },
@@ -3576,7 +3576,7 @@
    "clinic_address": "日吉町5-35",
    "clinic_tel": "0942-32-8044",
    "clinic_remarks": "a:5:{i:0;s:33:\"local_dentist_clinic_option_name1\";i:1;s:33:\"local_dentist_clinic_option_name2\";i:2;s:33:\"local_dentist_clinic_option_name3\";i:3;s:33:\"local_dentist_clinic_option_name4\";i:4;s:33:\"local_dentist_clinic_option_name5\";}",
-   "holiday-clinic": "show",
+   "holiday-clinic": "hide",
    "holiday_days": "20261129"
   }
  },
@@ -5374,7 +5374,7 @@
   ],
   "cats": [],
   "meta": {
-   "holiday-clinic": "show",
+   "holiday-clinic": "hide",
    "holiday_days": "20261122",
    "clinic_name": "くまもと歯科医院",
    "clinic_address": "東町42-17　山本ビル1階",
