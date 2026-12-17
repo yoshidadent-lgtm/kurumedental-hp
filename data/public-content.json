@@ -3529,7 +3529,7 @@
    "clinic_address": "櫛原町128-7",
    "clinic_tel": "0942-65-5537",
    "clinic_remarks": "a:4:{i:0;s:33:\"local_dentist_clinic_option_name1\";i:1;s:33:\"local_dentist_clinic_option_name2\";i:2;s:33:\"local_dentist_clinic_option_name3\";i:3;s:33:\"local_dentist_clinic_option_name5\";}",
-   "holiday-clinic": "show",
+   "holiday-clinic": "hide",
    "holiday_days": "20261213"
   }
  },
